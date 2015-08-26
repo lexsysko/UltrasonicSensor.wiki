@@ -1,2 +1,2 @@
-Video
-Photo
+* Video
+* Photo
